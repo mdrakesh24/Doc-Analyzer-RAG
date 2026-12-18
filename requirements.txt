@@ -1,0 +1,10 @@
+streamlit
+chromadb
+sentence-transformers
+pypdf
+cryptography>=3.1
+python-docx
+ollama
+numpy
+pandas
+scikit-learn
